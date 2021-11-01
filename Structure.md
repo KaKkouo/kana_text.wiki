@@ -1,4 +1,7 @@
 # class KanaText(Text)
+
+注意）2021-11-01現在は結構古い情報になってしまっている。
+
 ## data structure
 ### ex. KanaText('かな|用語^11')
 
