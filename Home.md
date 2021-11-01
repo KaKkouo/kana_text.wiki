@@ -1,1 +1,2 @@
-（工事中）
+- [データ構造](Structure)
+- [記法](Notation)
