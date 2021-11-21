@@ -1,5 +1,8 @@
 h1. index.py関連メモ
 
-{{toc}}
+h2. entry_type
 
-h2. 
+新規にタイプを追加しても無視される。
+
+* sphinx/util/nodes.py
+** indextypes, process_index_entry
