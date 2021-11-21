@@ -6,4 +6,4 @@ h2. entry_type
 
 * sphinx/util/nodes.py
 ** indextypes, process_index_entry
-* https://github.com/KaKkouo/kana_text/issues/26
+* "issue 26":https://github.com/KaKkouo/kana_text/issues/26
